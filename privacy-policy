@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Druvatara Gem</title>
+  <meta name="description" content="Privacy Policy for the Druvatara Gem mobile application." />
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1f2430;
+      --muted: #5b6472;
+      --accent: #c9a227;
+      --dark: #14161a;
+      --border: #e6e8ee;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    header {
+      background: linear-gradient(135deg, #14161a 0%, #23272f 100%);
+      color: #fff;
+      padding: 48px 20px 40px;
+      text-align: center;
+      border-bottom: 3px solid var(--accent);
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      letter-spacing: 0.3px;
+    }
+    header p {
+      margin: 2px 0;
+      color: #c7ccd6;
+      font-size: 0.95rem;
+    }
+    header .brand {
+      color: var(--accent);
+      font-weight: 700;
+    }
+    main {
+      max-width: 860px;
+      margin: -28px auto 60px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 34px;
+      box-shadow: 0 10px 30px rgba(20, 22, 26, 0.06);
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin: 34px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+    }
+    h2:first-of-type { margin-top: 0; }
+    h3 {
+      font-size: 1.02rem;
+      margin: 20px 0 6px;
+      color: var(--dark);
+    }
+    p, li { color: var(--text); }
+    ul { padding-left: 22px; margin: 8px 0; }
+    li { margin: 6px 0; }
+    a { color: #0a63c9; text-decoration: none; word-break: break-word; }
+    a:hover { text-decoration: underline; }
+    .meta {
+      background: #fbf7e9;
+      border: 1px solid #efe2b8;
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: 0.92rem;
+      color: #6b5a17;
+      margin-bottom: 24px;
+    }
+    .note {
+      background: #f0f6ff;
+      border-left: 4px solid #4a86e8;
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin: 14px 0;
+      font-size: 0.95rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: #f2f4f8; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 24px 16px 48px;
+    }
+    @media (max-width: 600px) {
+      .card { padding: 24px 18px; }
+      header h1 { font-size: 1.5rem; }
+      table, thead, tbody, th, td, tr { display: block; }
+      th { border-bottom: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Privacy Policy</h1>
+    <p class="brand">Druvatara Gem</p>
+    <p>Package: com.taragemappclient.sangeetap</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="meta">
+        <strong>Effective date:</strong> December 10, 2026 &nbsp;|&nbsp;
+        <strong>Last updated:</strong> December 10, 2026
+      </div>
+
+      <p>
+        This Privacy Policy describes how <strong>Druvatara Gem</strong> ("we", "us", or "our")
+        collects, uses, and shares information when you use the <strong>Druvatara Gem</strong>
+        mobile application (the "App"). By downloading, installing, or using the App, you agree
+        to the practices described in this Privacy Policy.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <p>We collect limited information to operate and improve the App:</p>
+      <h3>Information you provide</h3>
+      <ul>
+        <li>Account details such as your name, email address, phone number, and delivery/shipping address when you register or place an order.</li>
+        <li>Order information, including products viewed or purchased and payment/transaction status.</li>
+        <li>Messages or requests you send to our support team.</li>
+      </ul>
+      <h3>Information collected automatically</h3>
+      <ul>
+        <li>Device information (device model, operating system version, language, and general region).</li>
+        <li>Advertising identifier (such as the Android Advertising ID) and app usage data.</li>
+        <li>Approximate location derived from your IP address (used for ads and analytics, not precise GPS tracking).</li>
+        <li>Log data such as crash reports, diagnostics, and performance information.</li>
+      </ul>
+      <div class="note">
+        We do <strong>not</strong> knowingly collect sensitive personal information such as
+        biometric data, health data, or precise real-time GPS location.
+      </div>
+
+      <h2>2. How We Use Your Information</h2>
+      <ul>
+        <li>To create and manage your account and process orders.</li>
+        <li>To provide, operate, maintain, and improve the App and its features.</li>
+        <li>To display advertisements (see Section 3) and measure their performance.</li>
+        <li>To send service-related notifications, updates, and customer support responses.</li>
+        <li>To detect, prevent, and address technical issues, fraud, or abuse.</li>
+        <li>To comply with applicable legal obligations.</li>
+      </ul>
+
+      <h2>3. Advertising &mdash; Google AdMob</h2>
+      <p>
+        The App uses <strong>Google AdMob</strong>, a mobile advertising service provided by
+        Google LLC, to display advertisements. AdMob helps keep the App free to use.
+      </p>
+      <p>Through AdMob, Google and its advertising partners may automatically collect and process:</p>
+      <ul>
+        <li>Your advertising identifier (Android Advertising ID) and other device identifiers.</li>
+        <li>Device information, such as device type, operating system, and language.</li>
+        <li>Approximate location derived from your IP address.</li>
+        <li>Ad interaction data, such as which ads are shown, viewed, or clicked.</li>
+      </ul>
+      <p>
+        This information is used to serve <strong>personalized</strong> and
+        <strong>non-personalized</strong> advertisements, to limit how often you see the same ad,
+        to measure ad effectiveness, and to prevent fraud.
+      </p>
+
+      <h3>Your choices for personalized advertising</h3>
+      <ul>
+        <li>On your Android device, open <em>Settings &rarr; Google &rarr; Ads</em> to opt out of ad personalization and/or delete your advertising ID.</li>
+        <li>You can reset your advertising ID at any time through the same device settings.</li>
+        <li>Where required by law (for example in the European Economic Area, the United Kingdom, and Switzerland), we request your consent before serving personalized ads.</li>
+      </ul>
+
+      <p>Learn more from Google:</p>
+      <ul>
+        <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+        <li>How Google uses information from sites or apps that use our services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a></li>
+        <li>AdMob &amp; Google Ads policies: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">https://support.google.com/admob/answer/6128543</a></li>
+      </ul>
+
+      <h2>4. Third-Party Services</h2>
+      <p>
+        The App uses third-party services that may collect information used to identify you.
+        Each provider processes data under its own privacy policy:
+      </p>
+      <table>
+        <thead>
+          <tr><th>Service</th><th>Purpose</th><th>Privacy Policy</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Google AdMob</td>
+            <td>Displaying advertisements</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td>
+          </tr>
+          <tr>
+            <td>Google Firebase (Authentication, Analytics, Crashlytics, Cloud Messaging)</td>
+            <td>Sign-in, app analytics, crash reporting, notifications</td>
+            <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td>
+          </tr>
+          <tr>
+            <td>Google Play Services</td>
+            <td>Core platform services</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5. Sharing and Disclosure of Information</h2>
+      <p>We do not sell your personal information. We may share information:</p>
+      <ul>
+        <li>With the third-party service providers listed above, to operate the App and serve ads.</li>
+        <li>To comply with legal obligations, respond to lawful requests, or protect our rights and the safety of users.</li>
+        <li>In connection with a business transfer, merger, or acquisition, subject to this policy.</li>
+      </ul>
+
+      <h2>6. Data Retention</h2>
+      <p>
+        We retain personal information only for as long as necessary to fulfill the purposes
+        described in this Privacy Policy, comply with legal obligations, resolve disputes, and
+        enforce our agreements. Information collected by third parties (such as Google AdMob)
+        is retained according to their own policies.
+      </p>
+
+      <h2>7. Data Security</h2>
+      <p>
+        We use reasonable administrative, technical, and organizational measures to protect your
+        information. However, no method of transmission over the internet or electronic storage
+        is 100% secure, and we cannot guarantee absolute security.
+      </p>
+
+      <h2>8. Children's Privacy</h2>
+      <p>
+        The App is not directed to children under the age of 13 (or the applicable minimum age in
+        your jurisdiction). We do not knowingly collect personal information from children. If you
+        believe a child has provided us with personal information, please contact us and we will
+        delete it promptly.
+      </p>
+
+      <h2>9. Your Privacy Rights</h2>
+      <p>
+        Depending on your location, you may have the right to access, correct, or delete your
+        personal information, object to or restrict certain processing, and withdraw consent.
+        To exercise these rights, contact us using the details below.
+      </p>
+      <ul>
+        <li><strong>EEA/UK (GDPR):</strong> You may also lodge a complaint with your local data protection authority.</li>
+        <li><strong>California (CCPA/CPRA):</strong> You may request to know, delete, or opt out of the sale/sharing of personal information.</li>
+      </ul>
+
+      <h2>10. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be posted on this
+        page with an updated "Last updated" date. We encourage you to review this page periodically.
+      </p>
+
+      <h2>11. Contact Us</h2>
+      <p>
+        If you have any questions or concerns about this Privacy Policy or our data practices,
+        please contact us at:
+      </p>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:yashrajyrpproductions.09@gmail.com">yashrajyrpproductions.09@gmail.com</a></li>
+        <li><strong>Phone:</strong> <a href="tel:+919538739215">+91 95387 39215</a></li>
+        <li><strong>App:</strong> Druvatara Gem</li>
+      </ul>
+
+      <p style="margin-top:32px; color:var(--muted); font-size:0.9rem;">
+        By using the Druvatara Gem app, you acknowledge that you have read and understood this
+        Privacy Policy.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Druvatara Gem. All rights reserved.
+  </footer>
+</body>
+</html>
